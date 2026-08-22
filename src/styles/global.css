@@ -1,0 +1,997 @@
+/* =========================================================
+   DIECASTVAULT - GLOBAL CSS (Updated)
+   Landing Page Full Width + Fitur Pages Centered
+========================================================= */
+
+/* =========================================================
+   ROOT VARIABLES
+========================================================= */
+
+:root {
+  --primary: #2563eb;
+  --primary-light: #3b82f6;
+  --primary-dark: #1d4ed8;
+  --accent: #f59e0b;
+  --success: #10b981;
+  --danger: #ef4444;
+  --white: #ffffff;
+  --gray-50: #f8f9fa;
+  --gray-100: #f1f3f5;
+  --gray-200: #e9ecef;
+  --gray-300: #dee2e6;
+  --gray-400: #adb5bd;
+  --gray-500: #6c757d;
+  --gray-600: #495057;
+  --gray-700: #343a40;
+  --gray-800: #212529;
+  --gray-900: #111827;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md: 0 2px 8px rgba(0,0,0,0.1);
+  --shadow-lg: 0 4px 16px rgba(0,0,0,0.12);
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+}
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =========================================================
+   ROOT CONTAINER (Full Width)
+========================================================= */
+
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================================================
+   PAGE CONTAINER (Untuk Fitur Pages)
+   Collection, Wishlist, Storage, dll
+========================================================= */
+
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* =========================================================
+   TYPOGRAPHY
+========================================================= */
+
+h1, h2, h3, h4 {
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* =========================================================
+   SELECTION
+========================================================= */
+
+::selection {
+  background: #bfdbfe;
+  color: #1e3a8a;
+}
+
+/* =========================================================
+   DIECASTVAULT - LANDING PAGE (Optimized)
+   Desktop / Laptop Only
+========================================================= */
+
+/* =========================================================
+   MAIN WRAPPER
+========================================================= */
+
+.landing-page {
+  position: relative;
+  min-height: 100vh;
+  overflow-x: visible;
+  background: #ffffff;
+  color: #0f172a;
+}
+
+/* =========================================================
+   BACKGROUND GRID (sangat tipis, tetap)
+========================================================= */
+
+.landing-bg-pattern {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-image:
+    linear-gradient(rgba(37, 99, 235, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37, 99, 235, 0.035) 1px, transparent 1px);
+  background-size: 40px 40px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* =========================================================
+   FLOATING NAVBAR
+========================================================= */
+
+.landing-floating-navbar {
+  position: fixed;
+  top: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 80px);
+  max-width: 1180px;
+  min-height: 60px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+  z-index: 999;
+}
+
+.landing-floating-nav-inner {
+  min-height: 60px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* =========================================================
+   NAVBAR LOGO (tanpa D)
+========================================================= */
+
+.landing-floating-logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #0f172a;
+  flex-shrink: 0;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+.landing-floating-logo-mark {
+  display: none; /* hilangkan logo D */
+}
+
+.landing-floating-logo-text {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+/* =========================================================
+   NAVBAR LINKS
+========================================================= */
+
+.landing-floating-nav-links {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.landing-floating-nav-link {
+  padding: 8px 14px;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: color 0.2s, background 0.2s;
+}
+
+.landing-floating-nav-link:hover {
+  color: #2563eb;
+  background: #f1f5f9;
+}
+
+.landing-floating-nav-link.active {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+/* =========================================================
+   NAVBAR RIGHT
+========================================================= */
+
+.landing-floating-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.landing-floating-action-link {
+  padding: 8px 12px;
+  color: #475569;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: color 0.2s, background 0.2s;
+}
+
+.landing-floating-action-link:hover {
+  color: #2563eb;
+  background: #f1f5f9;
+}
+
+/* =========================================================
+   LOGIN BUTTON (clean)
+========================================================= */
+
+.landing-floating-login {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 18px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.landing-floating-login span {
+  font-size: 15px;
+  line-height: 1;
+}
+
+.landing-floating-login:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+/* =========================================================
+   LOGOUT
+========================================================= */
+
+.landing-floating-logout {
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #dc2626;
+  padding: 8px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.landing-floating-logout:hover {
+  background: #fee2e2;
+  border-color: #fca5a5;
+}
+
+/* =========================================================
+   HERO (padding-top dikurangi)
+========================================================= */
+
+.landing-hero {
+  position: relative;
+  min-height: 700px;
+  padding: 100px 40px 60px;   /* ← padding-top 100px (sebelumnya 155px) */
+  border-bottom: 1px solid #e2e8f0;
+  background: #ffffff;
+  z-index: 1;
+}
+
+.landing-hero-inner {
+  position: relative;
+  max-width: 1180px;
+  min-height: 520px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+/* =========================================================
+   HERO CONTENT
+========================================================= */
+
+.landing-hero-content {
+  position: relative;
+  z-index: 3;
+  max-width: 540px;
+}
+
+.landing-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  padding: 6px 14px;
+  border: 1px solid #dbeafe;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border-radius: 20px;
+}
+
+.landing-badge-dot {
+  width: 6px;
+  height: 6px;
+  background: #2563eb;
+  border-radius: 50%;
+}
+
+.landing-hero-content h1 {
+  margin: 0 0 18px;
+  color: #0f172a;
+  font-size: 56px;
+  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.landing-hero-content h1 span {
+  color: #2563eb;
+}
+
+.landing-hero-description {
+  max-width: 480px;
+  margin: 0 0 28px;
+  color: #475569;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* =========================================================
+   HERO BUTTONS (tanpa shadow berlebihan)
+========================================================= */
+
+.landing-hero-btns {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.landing-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 28px;
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.landing-btn-primary span {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.landing-btn-primary:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.landing-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 28px;
+  background: transparent;
+  color: #2563eb;
+  border: 1.5px solid #bfdbfe;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s, border-color 0.2s, transform 0.1s;
+}
+
+.landing-btn-outline:hover {
+  background: #f8fafc;
+  border-color: #93c5fd;
+  transform: translateY(-2px);
+}
+
+.landing-hero-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #94a3b8;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.landing-hero-note span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  background: #dcfce7;
+  color: #16a34a;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* =========================================================
+   HERO VISUAL
+========================================================= */
+
+.landing-hero-visual {
+  position: relative;
+  height: 480px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.landing-image-backdrop {
+  position: absolute;
+  width: 440px;
+  height: 440px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  transform: rotate(5deg);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.04);
+}
+
+.landing-image-backdrop::before {
+  content: "";
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  width: 110px;
+  height: 110px;
+  background: #2563eb;
+  opacity: 0.06;
+  border-radius: 12px;
+}
+
+.landing-hero-image {
+  position: relative;
+  z-index: 2;
+  width: 500px;
+  max-width: 100%;
+  max-height: 480px;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.06));
+  transform: rotate(-2deg);
+  transition: transform 0.3s ease;
+}
+
+.landing-hero-image:hover {
+  transform: rotate(0deg) translateY(-4px);
+}
+
+/* =========================================================
+   IMAGE LABELS
+========================================================= */
+
+.landing-image-label {
+  position: absolute;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #e2e8f0;
+  color: #475569;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+}
+
+.landing-image-label strong {
+  color: #2563eb;
+}
+
+.landing-image-label-top {
+  top: 40px;
+  right: 10px;
+}
+
+.landing-image-label-bottom {
+  bottom: 36px;
+  left: 10px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+
+/* =========================================================
+   HERO BOTTOM STATS
+========================================================= */
+
+.landing-hero-bottom {
+  position: relative;
+  max-width: 1180px;
+  margin: 18px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.landing-mini-stat {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.landing-mini-stat strong {
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.landing-mini-stat span {
+  color: #94a3b8;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.landing-mini-divider {
+  width: 1px;
+  height: 22px;
+  background: #e2e8f0;
+}
+
+/* =========================================================
+   FEATURES SECTION
+========================================================= */
+
+.landing-features-section {
+  position: relative;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 80px 0 100px;
+  z-index: 1;
+}
+
+.landing-section-header {
+  display: grid;
+  grid-template-columns: 1fr 0.65fr;
+  align-items: end;
+  gap: 70px;
+  margin-bottom: 48px;
+}
+
+.landing-section-label {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.landing-section-header h2 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 38px;
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+.landing-section-header h2 span {
+  color: #94a3b8;
+}
+
+.landing-section-header > p {
+  margin: 0;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* =========================================================
+   FEATURE GRID
+========================================================= */
+
+.landing-about-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.landing-feature {
+  position: relative;
+  min-height: 190px;
+  padding: 26px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.landing-feature:hover {
+  border-color: #93c5fd;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.03);
+}
+
+.landing-feature-number {
+  margin-bottom: 24px;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.landing-feature h3 {
+  margin: 0 0 8px;
+  color: #0f172a;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.landing-feature p {
+  max-width: 290px;
+  margin: 0;
+  color: #475569;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.landing-feature-main {
+  grid-column: span 2;
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+}
+
+.landing-feature-main .landing-feature-content {
+  max-width: 450px;
+}
+
+.landing-feature-main .landing-feature-number {
+  margin-bottom: 20px;
+}
+
+.landing-feature-main h3 {
+  font-size: 20px;
+}
+
+.landing-feature-main p {
+  max-width: 470px;
+  font-size: 14px;
+}
+
+.landing-feature-arrow {
+  position: absolute;
+  right: 24px;
+  bottom: 22px;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f1f5f9;
+  color: #2563eb;
+  border-radius: 8px;
+  font-size: 18px;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.landing-feature:hover .landing-feature-arrow {
+  background: #2563eb;
+  color: #ffffff;
+  transform: translateX(4px);
+}
+
+/* =========================================================
+   ABOUT DETAIL
+========================================================= */
+
+.landing-about-detail {
+  position: relative;
+  max-width: 1180px;
+  min-height: 440px;
+  margin: 0 auto;
+  padding: 80px 0;
+  display: grid;
+  grid-template-columns: 1fr 0.45fr;
+  gap: 80px;
+  border-top: 1px solid #e2e8f0;
+  z-index: 1;
+}
+
+.landing-about-detail-inner {
+  max-width: 700px;
+}
+
+.landing-about-detail-label {
+  margin-bottom: 14px;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.landing-about-detail h2 {
+  margin: 0 0 20px;
+  color: #0f172a;
+  font-size: 44px;
+  line-height: 1.08;
+  font-weight: 800;
+  letter-spacing: -1.8px;
+}
+
+.landing-about-detail h2 span {
+  color: #94a3b8;
+}
+
+.landing-about-detail p {
+  max-width: 650px;
+  margin: 0 0 14px;
+  color: #475569;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.landing-about-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 8px;
+  color: #cbd5e1;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.landing-about-line {
+  width: 70px;
+  height: 2px;
+  margin-bottom: 8px;
+  background: #2563eb;
+}
+
+/* =========================================================
+   CTA (Updated)
+========================================================= */
+
+.landing-cta {
+  position: relative;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 24px;
+  background: #ffffff;
+  border-top: 1px solid #e2e8f0;
+  z-index: 1;
+}
+
+.landing-cta-inner {
+  position: relative;
+  max-width: 1180px;
+  margin: 0 auto;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.landing-cta-text {
+  flex: 1;
+}
+
+.landing-cta .landing-section-label {
+  color: #2563eb;
+}
+
+.landing-cta-text h2 {
+  margin: 0 0 18px;
+  color: #0f172a;
+  font-size: 32px;
+  line-height: 1.08;
+  font-weight: 800;
+  letter-spacing: -1.8px;
+}
+
+.landing-cta-text h2 span {
+  color: #2563eb;
+}
+
+.landing-cta-text p {
+  max-width: 540px;
+  margin: 0 0 24px;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.landing-cta-visual {
+  flex-shrink: 0;
+}
+
+.landing-cta-image {
+  width: 350px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* =========================================================
+   FOOTER (tanpa logo D)
+========================================================= */
+
+.landing-footer {
+  background: #ffffff;
+  border-top: 1px solid #e2e8f0;
+  z-index: 2;
+}
+
+.landing-footer-inner {
+  max-width: 1180px;
+  min-height: 72px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.landing-footer-inner .landing-logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #0f172a;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.landing-logo-mark {
+  display: none; /* hilangkan D */
+}
+
+.landing-footer-inner p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.landing-footer-inner > span {
+  color: #cbd5e1;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 768px) {
+  .landing-hero-inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .landing-hero-content h1 {
+    font-size: 40px;
+  }
+  
+  .landing-about-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .landing-feature-main {
+    grid-column: span 1;
+  }
+  
+  .landing-about-detail {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .landing-section-header {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .landing-cta-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .landing-cta-image {
+    width: 250px;
+  }
+  
+  .landing-floating-navbar {
+    width: calc(100% - 40px);
+  }
+  
+  .landing-floating-nav-links {
+    display: none;
+  }
+}
+
+/* =========================================================
+   SELECTION & SCROLLBAR
+========================================================= */
+
+.landing-page ::selection {
+  background: #bfdbfe;
+  color: #1e3a8a;
+}
+
+.landing-page::-webkit-scrollbar {
+  width: 6px;
+}
+
+.landing-page::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.landing-page::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.landing-page::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
